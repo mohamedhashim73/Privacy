@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy and Terms & Conditions for حساب الصنايعي (Sanay3i), an offline job and payment tracker for craftsmen.">
+  <meta name="theme-color" content="#CC5500">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy Policy &amp; Terms — حساب الصنايعي (Sanay3i)</title>
+  <style>
+    :root {
+      --bg: #f6f0e9;
+      --bg-accent: #efe2d5;
+      --card: #fffdfb;
+      --card-soft: #fbf3eb;
+      --text: #251d17;
+      --muted: #6d5e51;
+      --brand: #cc5500;
+      --brand-strong: #9a3f00;
+      --brand-soft: #f9e2d1;
+      --border: #e8d9cb;
+      --ok: #1f7a4d;
+      --ok-soft: #e3f3ea;
+      --no: #a3452f;
+      --no-soft: #f8e5df;
+      --shadow: 0 18px 45px rgba(74, 45, 24, 0.10);
+      --radius: 24px;
+      --max: 960px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 12% 0%, rgba(204, 85, 0, 0.13), transparent 34rem),
+        radial-gradient(circle at 88% 10%, rgba(204, 85, 0, 0.08), transparent 28rem),
+        var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: var(--brand-strong);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: var(--brand);
+    }
+
+    .page {
+      width: min(100% - 28px, var(--max));
+      margin: 32px auto;
+      display: grid;
+      gap: 16px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: clamp(20px, 4.5vw, 36px);
+      box-shadow: var(--shadow);
+    }
+
+    .hero {
+      background:
+        linear-gradient(135deg, rgba(204, 85, 0, 0.12), transparent 58%),
+        var(--card);
+      overflow: hidden;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 210px;
+      height: 210px;
+      right: -70px;
+      top: -80px;
+      border-radius: 50%;
+      background: rgba(204, 85, 0, 0.10);
+      pointer-events: none;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .brand-mark {
+      width: 58px;
+      height: 58px;
+      border-radius: 18px;
+      background: var(--brand);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 10px 22px rgba(204, 85, 0, 0.28);
+      flex: 0 0 auto;
+    }
+
+    .brand-mark svg {
+      width: 31px;
+      height: 31px;
+      display: block;
+    }
+
+    .eyebrow {
+      margin: 0 0 2px;
+      color: var(--brand-strong);
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+
+    .app-name {
+      margin: 0;
+      font-size: clamp(1.55rem, 4vw, 2.15rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .app-name span {
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    h1 {
+      margin: 26px 0 8px;
+      font-size: clamp(1.8rem, 5vw, 2.8rem);
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      position: relative;
+      z-index: 1;
+    }
+
+    .lede {
+      margin: 0;
+      max-width: 68ch;
+      color: var(--muted);
+      font-size: clamp(1rem, 2.2vw, 1.12rem);
+      position: relative;
+      z-index: 1;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card-soft);
+      color: var(--muted);
+      font-size: 0.84rem;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    .pill::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--brand);
+      flex: 0 0 auto;
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 22px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .summary-item {
+      background: var(--card-soft);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 14px;
+    }
+
+    .summary-item strong {
+      display: block;
+      font-size: 0.93rem;
+      margin-bottom: 2px;
+    }
+
+    .summary-item span {
+      color: var(--muted);
+      font-size: 0.85rem;
+      line-height: 1.45;
+      display: block;
+    }
+
+    .toc h2 {
+      margin: 0 0 14px;
+      font-size: 1.05rem;
+      letter-spacing: 0.01em;
+    }
+
+    .toc-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px 20px;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+
+    .toc-grid a {
+      display: block;
+      padding: 7px 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+    }
+
+    .toc-grid a:hover {
+      color: var(--brand-strong);
+      border-bottom-color: var(--brand-soft);
+    }
+
+    section[id] {
+      scroll-margin-top: 20px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .section-number {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      background: var(--brand-soft);
+      color: var(--brand-strong);
+      display: grid;
+      place-items: center;
+      font-size: 0.83rem;
+      font-weight: 800;
+      flex: 0 0 auto;
+      margin-top: 2px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(1.22rem, 3vw, 1.55rem);
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+    }
+
+    h3 {
+      margin: 24px 0 8px;
+      font-size: 1.04rem;
+      line-height: 1.35;
+      letter-spacing: -0.005em;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    p:last-child,
+    ul:last-child,
+    ol:last-child {
+      margin-bottom: 0;
+    }
+
+    ul,
+    ol {
+      margin: 0 0 14px;
+      padding-left: 1.25rem;
+    }
+
+    li {
+      margin: 6px 0;
+      padding-left: 2px;
+    }
+
+    li::marker {
+      color: var(--brand);
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .panel {
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 16px;
+      background: var(--card-soft);
+    }
+
+    .panel h3 {
+      margin: 0 0 10px;
+      font-size: 0.98rem;
+    }
+
+    .panel ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .panel li {
+      position: relative;
+      padding-left: 24px;
+      margin: 7px 0;
+      font-size: 0.93rem;
+      line-height: 1.55;
+    }
+
+    .panel li::before {
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-weight: 800;
+      font-size: 0.9rem;
+    }
+
+    .panel.stored {
+      background: var(--ok-soft);
+      border-color: rgba(31, 122, 77, 0.20);
+    }
+
+    .panel.stored li::before {
+      content: "✓";
+      color: var(--ok);
+    }
+
+    .panel.not-stored {
+      background: var(--no-soft);
+      border-color: rgba(163, 69, 47, 0.20);
+    }
+
+    .panel.not-stored li::before {
+      content: "×";
+      color: var(--no);
+    }
+
+    .note {
+      border-left: 4px solid var(--brand);
+      background: var(--brand-soft);
+      border-radius: 0 14px 14px 0;
+      padding: 14px 16px;
+      margin: 18px 0;
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+
+    .note strong {
+      color: var(--brand-strong);
+    }
+
+    .contact-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: var(--card-soft);
+      padding: 18px;
+      margin-top: 16px;
+    }
+
+    .contact-box p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .contact-box a {
+      display: inline-block;
+      background: var(--brand);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 11px 16px;
+      border-radius: 12px;
+      word-break: break-word;
+      box-shadow: 0 8px 18px rgba(204, 85, 0, 0.22);
+    }
+
+    .contact-box a:hover {
+      background: var(--brand-strong);
+      color: #fff;
+    }
+
+    .divider-label {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin: 8px 2px;
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .divider-label::before,
+    .divider-label::after {
+      content: "";
+      height: 1px;
+      background: var(--border);
+      flex: 1;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 8px 12px 30px;
+    }
+
+    footer a {
+      color: inherit;
+    }
+
+    @media (max-width: 680px) {
+      body {
+        font-size: 15px;
+      }
+
+      .page {
+        width: min(100% - 20px, var(--max));
+        margin: 14px auto 26px;
+        gap: 12px;
+      }
+
+      .card {
+        border-radius: 20px;
+        padding: 20px 17px;
+      }
+
+      .summary-grid,
+      .split,
+      .toc-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .brand-mark {
+        width: 52px;
+        height: 52px;
+        border-radius: 16px;
+      }
+
+      .contact-box {
+        align-items: stretch;
+      }
+
+      .contact-box a {
+        text-align: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #171310;
+        --bg-accent: #211a15;
+        --card: #211b17;
+        --card-soft: #2a221c;
+        --text: #f5ede6;
+        --muted: #c6b6a7;
+        --brand: #ff8a3d;
+        --brand-strong: #ffb27d;
+        --brand-soft: #3a271b;
+        --border: #3b3028;
+        --ok: #6ed5a1;
+        --ok-soft: #1c3328;
+        --no: #ff9c87;
+        --no-soft: #3a241e;
+        --shadow: 0 18px 48px rgba(0, 0, 0, 0.34);
+      }
+
+      body {
+        background:
+          radial-gradient(circle at 12% 0%, rgba(255, 138, 61, 0.12), transparent 34rem),
+          radial-gradient(circle at 88% 10%, rgba(255, 138, 61, 0.07), transparent 28rem),
+          var(--bg);
+      }
+
+      .hero {
+        background:
+          linear-gradient(135deg, rgba(255, 138, 61, 0.12), transparent 58%),
+          var(--card);
+      }
+
+      .hero::after {
+        background: rgba(255, 138, 61, 0.08);
+      }
+
+      .contact-box a {
+        color: #1b120c;
+      }
+
+      .contact-box a:hover {
+        color: #1b120c;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        color: #000;
+        font-size: 11pt;
+      }
+
+      .page {
+        width: 100%;
+        margin: 0;
+        gap: 10px;
+      }
+
+      .card {
+        box-shadow: none;
+        border-color: #ccc;
+        break-inside: avoid;
+      }
+
+      .toc {
+        display: none;
+      }
+
+      a {
+        color: #000;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+
+    <header class="card hero">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14.7 6.3a4.2 4.2 0 0 0-5.4 5.4L4 17v3h3l5.3-5.3a4.2 4.2 0 0 0 5.4-5.4l-2.4 2.4-2.9-.7-.7-2.9 2.4-2.4Z" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div>
+          <p class="eyebrow" lang="ar" dir="rtl">حساب الصنايعي</p>
+          <p class="app-name">Sanay3i <span>— craftsman account tracker</span></p>
+        </div>
+      </div>
+
+      <h1>Privacy Policy &amp; Terms &amp; Conditions</h1>
+      <p class="lede">
+        This page explains how <strong>حساب الصنايعي (Sanay3i)</strong> handles your information and the terms that apply when you use the app. Sanay3i is a simple, offline record book for craftsmen and tradespeople. It is designed to keep your job records on your own device.
+      </p>
+
+      <div class="meta-row">
+        <span class="pill">Effective 13 December 2026</span>
+        <span class="pill">Last updated 13 December 2026</span>
+        <span class="pill">Offline-first</span>
+      </div>
+
+      <div class="summary-grid">
+        <div class="summary-item">
+          <strong>No account needed</strong>
+          <span>No sign-up, login, email, or phone number.</span>
+        </div>
+        <div class="summary-item">
+          <strong>No ads or analytics</strong>
+          <span>No advertising, tracking, profiling, or crash reporting.</span>
+        </div>
+        <div class="summary-item">
+          <strong>Local by default</strong>
+          <span>Your records stay in the app's private storage on your device.</span>
+        </div>
+      </div>
+    </header>
+
+    <nav class="card toc" aria-label="On this page">
+      <h2>On this page</h2>
+      <ul class="toc-grid">
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#data-collection">Data Collection</a></li>
+        <li><a href="#use-of-data">Use of Data</a></li>
+        <li><a href="#data-sharing">Data Sharing</a></li>
+        <li><a href="#ads-third-party">Ads &amp; Third-Party Services</a></li>
+        <li><a href="#data-security">Data Security</a></li>
+        <li><a href="#retention">Data Retention &amp; Deletion</a></li>
+        <li><a href="#children">Children’s Privacy</a></li>
+        <li><a href="#changes">Changes to This Policy</a></li>
+        <li><a href="#terms">Terms &amp; Conditions</a></li>
+        <li><a href="#app-usage">App Usage</a></li>
+        <li><a href="#user-responsibility">User Responsibility</a></li>
+        <li><a href="#liability">Limitation of Liability</a></li>
+        <li><a href="#ownership">App Ownership</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <section class="card" id="overview">
+      <div class="section-head">
+        <div class="section-number">01</div>
+        <h2>Overview</h2>
+      </div>
+      <p>
+        Sanay3i helps craftsmen and small trades businesses record the agreed price of a job, customer payments, expenses such as materials and transport, the remaining balance, and simple period summaries. It also lets you export a plain-text report and create or restore a manual backup file.
+      </p>
+      <p>
+        The app is built for people such as plumbers, electricians, carpenters, painters, mechanics, and maintenance workers who need a clear personal record of cash-based work. It is a record-keeping tool, not a bank, payment processor, accounting service, tax filing service, or official invoicing system.
+      </p>
+      <p>
+        The release version of the app does not declare the Android internet permission, does not connect to a server controlled by the developer, and does not require an account. Your records are stored locally. Data leaves your device only when you choose to export a report or share a backup file through your device's share sheet.
+      </p>
+      <div class="note">
+        <strong>Plain-language summary:</strong> the developer does not collect your job records, does not run ads or analytics, and does not sell data. You are in control of the information you enter and of any file you choose to share.
+      </div>
+    </section>
+
+    <section class="card" id="data-collection">
+      <div class="section-head">
+        <div class="section-number">02</div>
+        <h2>Data Collection</h2>
+      </div>
+      <p>
+        Sanay3i does not require you to create an account and does not collect personal information on a server. The information you enter is saved in a local database and local app preferences on your device.
+      </p>
+
+      <div class="split">
+        <div class="panel stored">
+          <h3>Stored on your device only</h3>
+          <ul>
+            <li>Customer name or alias, which you may enter in any form you choose</li>
+            <li>Job description, start date, status, and optional notes</li>
+            <li>Agreed job price</li>
+            <li>Payments received, including amount, date, and optional note</li>
+            <li>Expenses such as materials or transport, including amount, date, and optional note</li>
+            <li>App preferences: display currency and light, dark, or automatic theme</li>
+          </ul>
+        </div>
+        <div class="panel not-stored">
+          <h3>Not collected by the developer</h3>
+          <ul>
+            <li>Your name, email address, phone number, or postal address</li>
+            <li>Contacts, location, camera, microphone, photos, or health data</li>
+            <li>Device identifiers, advertising ID, or precise device fingerprint</li>
+            <li>Usage analytics, behavioural profiles, or crash reports</li>
+            <li>Cookies, pixels, or web tracking technologies</li>
+            <li>Cloud copies, remote backups, or account data</li>
+            <li>Payment card or bank account details</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>Optional actions you control</h3>
+      <p>
+        The app can create two kinds of files at your request. A report is a plain-text summary of a selected period. A backup is a JSON file containing the records you entered. These files are created only when you tap the export or backup action. The app then opens your device's share sheet or file picker so you can decide where the file goes.
+      </p>
+      <p>
+        Sanay3i does not upload these files itself. If you send a file to another app, cloud drive, messaging service, or person, that destination may process and store the file under its own privacy policy. Backup files are not encrypted by Sanay3i, so anyone who obtains a backup file may be able to read its contents.
+      </p>
+      <p>
+        The app does not request access to your contacts, location, camera, microphone, photo library, or health data. Importing a backup uses the system file picker and reads only the file you explicitly select.
+      </p>
+    </section>
+
+    <section class="card" id="use-of-data">
+      <div class="section-head">
+        <div class="section-number">03</div>
+        <h2>Use of Data</h2>
+      </div>
+      <p>
+        The information stored by Sanay3i is used only to provide the features you see in the app. Specifically, it is used to:
+      </p>
+      <ul>
+        <li>Display your jobs, payments, expenses, remaining balances, estimated margin, and net cash figures.</li>
+        <li>Calculate period summaries for this month, the last 30 days, this year, or all records.</li>
+        <li>Generate the plain-text report that you choose to export.</li>
+        <li>Create and restore the manual backup file that you choose to save or load.</li>
+        <li>Remember your display currency and theme preference.</li>
+      </ul>
+      <p>
+        The developer does not use your records for advertising, profiling, credit scoring, eligibility decisions, or any automated decision-making. No data is sent to the developer for support, diagnostics, or product improvement. Because the app does not connect to a developer server, the developer cannot see or recover your records.
+      </p>
+      <p>
+        Sanay3i does not convert amounts between currencies. The selected currency is a display symbol only. The app also does not calculate taxes, generate official invoices, or provide financial, legal, or tax advice.
+      </p>
+    </section>
+
+    <section class="card" id="data-sharing">
+      <div class="section-head">
+        <div class="section-number">04</div>
+        <h2>Data Sharing</h2>
+      </div>
+      <p>
+        The developer does not receive, sell, rent, trade, or share your job records. There is no developer-operated server, account system, cloud sync, or remote backup.
+      </p>
+      <p>
+        Data can leave your device only through actions you take:
+      </p>
+      <ul>
+        <li><strong>Sharing a report or backup.</strong> The app asks your operating system to open a share sheet. You choose the destination app or service. The destination may process the file according to its own terms and privacy policy.</li>
+        <li><strong>Saving a backup file.</strong> You choose the folder or storage provider through the system file picker. That provider's terms apply to the stored file.</li>
+        <li><strong>Importing a backup.</strong> The app reads the file you select. It does not scan or upload other files on your device.</li>
+      </ul>
+      <p>
+        If you share a report or backup with another person or business, you are responsible for that disclosure and for ensuring you have the right to share the information it contains. A backup file can include customer names or aliases, job details, amounts, dates, and notes.
+      </p>
+      <p>
+        Sanay3i may be distributed through an app store. The app store operator processes information related to downloads, updates, and payments under its own policies. Sanay3i does not receive your app store account or payment card details from the store.
+      </p>
+    </section>
+
+    <section class="card" id="ads-third-party">
+      <div class="section-head">
+        <div class="section-number">05</div>
+        <h2>Ads &amp; Third-Party Services</h2>
+      </div>
+      <p>
+        Sanay3i contains no advertising and no advertising SDK. It does not use ad identifiers, targeted advertising, cross-app tracking, or promotional notifications.
+      </p>
+      <p>
+        Sanay3i contains no analytics SDK, no crash-reporting SDK, and no tracking pixels or cookies. The developer does not receive usage statistics or device telemetry from the app.
+      </p>
+      <p>
+        The app uses a small number of software libraries for local functionality, including local database storage, local preferences, date and number formatting, file selection, and the operating system share sheet. These libraries operate on your device as part of the app. The app does not use them to send your records to the developer.
+      </p>
+      <p>
+        The Cairo font bundled with the app is distributed under the SIL Open Font License; the license text is included with the app's font assets. Your use of Google Play or another app store is governed by that store's own terms and privacy policy.
+      </p>
+    </section>
+
+    <section class="card" id="data-security">
+      <div class="section-head">
+        <div class="section-number">06</div>
+        <h2>Data Security</h2>
+      </div>
+      <p>
+        Sanay3i stores its database and preferences in the app's private storage area, which is protected by the Android operating system's app sandbox. The release version does not transmit records over the internet. Android's system backup for this app is disabled in the app manifest, so the app does not automatically copy its database to a cloud backup service.
+      </p>
+      <p>
+        No method of storage is completely secure. You should protect your device with a screen lock and keep it up to date. If you export a backup or report, you are responsible for where you save it and who can access it.
+      </p>
+      <div class="note">
+        <strong>Important:</strong> backup files created by Sanay3i are not encrypted. Store them somewhere safe. If you lose your device, uninstall the app, clear its data, or lose a backup file, the developer cannot recover your records because the developer never receives them.
+      </div>
+      <p>
+        You can delete individual jobs, payments, and expenses inside the app. You can also use the “Delete all data” action in Settings to erase all app records. Uninstalling the app removes its local storage, subject to the behaviour of your device and operating system.
+      </p>
+    </section>
+
+    <section class="card" id="retention">
+      <div class="section-head">
+        <div class="section-number">07</div>
+        <h2>Data Retention &amp; Deletion</h2>
+      </div>
+      <p>
+        Your records remain on your device until you delete them, clear the app's storage, or uninstall the app. The developer does not hold a copy and therefore cannot delete, restore, or disclose records on your behalf.
+      </p>
+      <p>
+        Reports and backup files that you export are retained wherever you chose to save or send them. Deleting data inside Sanay3i does not automatically delete copies you previously exported, shared, or saved elsewhere. You must manage those copies yourself.
+      </p>
+      <p>
+        App preferences such as theme and currency remain until you change them, clear the app's storage, or uninstall the app.
+      </p>
+    </section>
+
+    <section class="card" id="children">
+      <div class="section-head">
+        <div class="section-number">08</div>
+        <h2>Children’s Privacy</h2>
+      </div>
+      <p>
+        Sanay3i is a business record-keeping tool intended for adults and working professionals. It is not directed to children under the age of 13, and the developer does not knowingly collect personal information from children.
+      </p>
+      <p>
+        Because the app has no account system and sends no records to the developer, the developer does not receive information that would identify a child. If you believe a child has entered personal information into the app, you can delete that information using the app's delete controls or the “Delete all data” action in Settings.
+      </p>
+      <p>
+        If you have a concern about children's privacy, contact the developer using the email address in the Contact Us section.
+      </p>
+    </section>
+
+    <section class="card" id="changes">
+      <div class="section-head">
+        <div class="section-number">09</div>
+        <h2>Changes to This Policy</h2>
+      </div>
+      <p>
+        This policy may be updated from time to time to reflect changes in the app, legal requirements, or the developer's practices. The “Last updated” date at the top of this page shows when the current version took effect.
+      </p>
+      <p>
+        If a change is material, the developer will take reasonable steps to make it clear, such as updating this page and, where appropriate, noting the change in the app's release information. Because the app does not collect contact details, the developer cannot send individual notice by email or SMS. You should review this page after app updates.
+      </p>
+      <p>
+        Continued use of Sanay3i after an updated policy is published means that you accept the updated policy. If you do not agree, you should stop using the app and delete your local data.
+      </p>
+    </section>
+
+    <div class="divider-label">Terms of Use</div>
+
+    <section class="card" id="terms">
+      <div class="section-head">
+        <div class="section-number">10</div>
+        <h2>Terms &amp; Conditions</h2>
+      </div>
+      <p>
+        These Terms &amp; Conditions govern your use of حساب الصنايعي (Sanay3i). By installing, opening, or using the app, you agree to these terms and to the Privacy Policy above. If you do not agree, do not install or use the app.
+      </p>
+      <p>
+        You must be legally able to enter into a binding agreement in your place of residence to use the app. If you use the app on behalf of a business, you confirm that you have authority to accept these terms for that business.
+      </p>
+      <p>
+        The app is provided as a personal record-keeping tool. It does not create a customer, contractor, employment, agency, partnership, or fiduciary relationship between you and the developer.
+      </p>
+    </section>
+
+    <section class="card" id="app-usage">
+      <div class="section-head">
+        <div class="section-number">11</div>
+        <h2>App Usage</h2>
+      </div>
+      <p>
+        Subject to these terms, the developer grants you a personal, limited, non-exclusive, non-transferable, revocable licence to install and use Sanay3i on devices you own or control, for your own lawful business or personal record-keeping.
+      </p>
+      <p>You agree not to:</p>
+      <ul>
+        <li>Copy, sell, rent, sublicense, distribute, or commercially exploit the app except as allowed by applicable law or an applicable open-source licence.</li>
+        <li>Reverse engineer, decompile, disassemble, or attempt to extract the source code of the app, except where such a restriction is prohibited by law.</li>
+        <li>Modify, tamper with, or bypass the app's security, signing, or access controls.</li>
+        <li>Use the app to store or share content that is unlawful, fraudulent, abusive, or infringes the rights of another person.</li>
+        <li>Use the app in a way that damages, disables, overloads, or interferes with the app or another person's device.</li>
+        <li>Represent the app as an official tax invoice, tax return, bank statement, audited financial statement, or government record.</li>
+      </ul>
+      <p>
+        The developer may release updates, fix defects, change features, or discontinue the app. Some updates may be required for continued compatibility with your device or operating system. The developer does not guarantee that every feature will remain available indefinitely.
+      </p>
+      <p>
+        The app is intended for use on supported Android devices. Performance, appearance, file sharing, file selection, and backup behaviour may vary by device manufacturer, Android version, storage provider, and installed apps.
+      </p>
+    </section>
+
+    <section class="card" id="user-responsibility">
+      <div class="section-head">
+        <div class="section-number">12</div>
+        <h2>User Responsibility</h2>
+      </div>
+      <p>You are responsible for:</p>
+      <ul>
+        <li><strong>Accuracy.</strong> Entering correct prices, payments, expenses, dates, customer details, and notes. The app calculates figures from the information you provide and does not verify it.</li>
+        <li><strong>Business records.</strong> Keeping your own official invoices, receipts, tax records, and accounting documents where required by law. Sanay3i is not a substitute for professional accounting or tax advice.</li>
+        <li><strong>Backups.</strong> Creating and safely storing backup files if you want protection against device loss, damage, reset, or app removal. Backup and restore are manual actions.</li>
+        <li><strong>Device security.</strong> Protecting your device with a screen lock, keeping the operating system updated, and preventing unauthorised access to the app and any exported files.</li>
+        <li><strong>Privacy of others.</strong> Ensuring you have the right to record and share information about your customers, including names, aliases, job details, and payment records, and complying with applicable privacy and data protection laws.</li>
+        <li><strong>File sharing.</strong> Choosing safe destinations for reports and backups. Backup files are unencrypted, and the developer is not responsible for copies you share or store elsewhere.</li>
+        <li><strong>Lawful use.</strong> Using the app only for lawful purposes and in compliance with the laws that apply to you.</li>
+      </ul>
+      <p>
+        You should review your entries before relying on them. If a calculation appears incorrect, verify the source data and, where necessary, consult a qualified professional.
+      </p>
+    </section>
+
+    <section class="card" id="liability">
+      <div class="section-head">
+        <div class="section-number">13</div>
+        <h2>Limitation of Liability</h2>
+      </div>
+      <p>
+        To the maximum extent permitted by applicable law, Sanay3i is provided “as is” and “as available”, without warranties of any kind, whether express, implied, or statutory, including implied warranties of merchantability, fitness for a particular purpose, accuracy, and non-infringement.
+      </p>
+      <p>
+        To the maximum extent permitted by applicable law, the developer is not liable for any indirect, incidental, special, consequential, exemplary, or punitive damages, or for any loss of profits, revenue, business, goodwill, data, records, or opportunity, arising out of or related to your use of or inability to use the app.
+      </p>
+      <p>
+        Without limiting the above, the developer is not responsible for losses caused by inaccurate entries, arithmetic or display errors, device failure, operating system changes, app removal, failure to create or protect a backup, loss or disclosure of an exported file, unauthorised access to your device, or reliance on figures shown in the app.
+      </p>
+      <p>
+        Where liability cannot be excluded by law, the developer's total liability for all claims relating to the app will not exceed the amount you paid for the app, or the minimum amount required by applicable law, whichever is greater. Some jurisdictions do not allow certain exclusions or limitations, so some of the above may not apply to you. Nothing in these terms limits rights that cannot legally be limited, including mandatory consumer rights.
+      </p>
+    </section>
+
+    <section class="card" id="ownership">
+      <div class="section-head">
+        <div class="section-number">14</div>
+        <h2>App Ownership</h2>
+      </div>
+      <p>
+        Sanay3i, including its name, visual design, user interface, source code, and original content, is owned by the app's developer and is protected by applicable intellectual property laws. These terms grant you a limited licence to use the app; they do not transfer ownership of the app or any intellectual property rights to you.
+      </p>
+      <p>
+        The data you enter remains yours. The developer does not claim ownership of your job records, customer details, notes, or exported files. Because the developer does not receive your data, the developer cannot use, license, or sell it.
+      </p>
+      <p>
+        The Cairo font included with the app is used under the SIL Open Font License, and its licence notice is included in the app's font assets. Any third-party software included in the app remains subject to its own licence terms.
+      </p>
+      <p>
+        You may not use the Sanay3i name, logo, or branding in a way that suggests endorsement, partnership, or an official connection without the developer's prior written permission.
+      </p>
+    </section>
+
+    <section class="card" id="contact">
+      <div class="section-head">
+        <div class="section-number">15</div>
+        <h2>Contact Us</h2>
+      </div>
+      <p>
+        If you have a question about this Privacy Policy, these Terms &amp; Conditions, or the way Sanay3i handles information, contact the developer by email:
+      </p>
+      <div class="contact-box">
+        <p>Email support for privacy, terms, and app questions.</p>
+        <a href="mailto:mohamedhashimrezk73@gmail.com">mohamedhashimrezk73@gmail.com</a>
+      </div>
+      <p style="margin-top:16px;">
+        Please include the app name and a clear description of your question. Do not send sensitive personal information, customer records, or backup files unless it is necessary and you are comfortable sharing them. The developer cannot access or recover data stored only on your device.
+      </p>
+    </section>
+
+    <footer>
+      <p>حساب الصنايعي (Sanay3i) — Privacy Policy &amp; Terms &amp; Conditions</p>
+      <p>Effective and last updated: 13 December 2026. Contact: <a href="mailto:mohamedhashimrezk73@gmail.com">mohamedhashimrezk73@gmail.com</a></p>
+    </footer>
+
+  </main>
+</body>
+</html>
