@@ -1,0 +1,642 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy and Terms &amp; Conditions for Damany (ضماني), an offline warranty and invoice organizer.">
+  <meta name="theme-color" content="#2563EB">
+  <title>Damany (ضماني) — Privacy Policy &amp; Terms</title>
+  <style>
+    :root {
+      --primary: #2563EB;
+      --primary-dark: #1E40AF;
+      --secondary: #60A5FA;
+      --background: #F5F7FC;
+      --surface: #FFFFFF;
+      --surface-alt: #EEF3FF;
+      --text-primary: #0F172A;
+      --text-secondary: #64748B;
+      --border: #E2E8F0;
+      --success: #16A34A;
+      --warning: #D97706;
+      --error: #DC2626;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      --max-width: 900px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --primary: #7BA6FF;
+        --primary-dark: #A9C4FF;
+        --secondary: #60A5FA;
+        --background: #0B1220;
+        --surface: #16203A;
+        --surface-alt: #1E2A47;
+        --text-primary: #E8EDF7;
+        --text-secondary: #A5B4CD;
+        --border: #2A3A5C;
+        --success: #4ADE80;
+        --warning: #FBBF24;
+        --error: #FF8A8A;
+        --shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at top left, rgba(37, 99, 235, 0.10), transparent 34rem),
+        radial-gradient(circle at bottom right, rgba(96, 165, 250, 0.10), transparent 30rem),
+        var(--background);
+      color: var(--text-primary);
+      font-family: "Cairo", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    .page {
+      width: min(100% - 32px, var(--max-width));
+      margin: 0 auto;
+      padding: 40px 0 56px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+      padding: clamp(22px, 4.5vw, 38px);
+      margin-bottom: 20px;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding-top: clamp(28px, 6vw, 46px);
+      padding-bottom: clamp(28px, 6vw, 46px);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 92% 8%, rgba(96, 165, 250, 0.22), transparent 16rem),
+        linear-gradient(135deg, rgba(37, 99, 235, 0.08), transparent 52%);
+      pointer-events: none;
+    }
+
+    .hero > * {
+      position: relative;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 12px;
+      border: 1px solid rgba(37, 99, 235, 0.24);
+      border-radius: 999px;
+      background: var(--surface-alt);
+      color: var(--primary-dark);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+
+    .badge::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--success);
+      box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.14);
+    }
+
+    h1 {
+      margin: 18px 0 8px;
+      font-size: clamp(2rem, 7vw, 3rem);
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+    }
+
+    h1 span {
+      color: var(--primary);
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .lede {
+      max-width: 62ch;
+      margin: 0;
+      color: var(--text-secondary);
+      font-size: clamp(1rem, 2.5vw, 1.1rem);
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      margin-top: 22px;
+      color: var(--text-secondary);
+      font-size: 0.86rem;
+    }
+
+    .meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .meta span::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--secondary);
+    }
+
+    .summary {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      padding: clamp(16px, 3vw, 24px);
+    }
+
+    .summary-item {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+    }
+
+    .summary-item strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 0.92rem;
+      color: var(--text-primary);
+    }
+
+    .summary-item span {
+      display: block;
+      color: var(--text-secondary);
+      font-size: 0.82rem;
+      line-height: 1.45;
+    }
+
+    h2 {
+      margin: 0 0 6px;
+      font-size: clamp(1.45rem, 4vw, 1.85rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    h2 + .section-note {
+      margin-top: 8px;
+    }
+
+    h3 {
+      margin: 30px 0 8px;
+      font-size: clamp(1.05rem, 2.6vw, 1.2rem);
+      line-height: 1.3;
+      color: var(--text-primary);
+    }
+
+    h4 {
+      margin: 20px 0 6px;
+      font-size: 0.98rem;
+      color: var(--text-primary);
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul,
+    ol {
+      margin: 0 0 16px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      font-weight: 700;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+      overflow-wrap: anywhere;
+    }
+
+    a:hover {
+      color: var(--primary-dark);
+    }
+
+    .section-note {
+      margin: 0 0 18px;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    .callout {
+      margin: 18px 0;
+      padding: 16px 18px;
+      border: 1px solid rgba(37, 99, 235, 0.22);
+      border-left: 4px solid var(--primary);
+      border-radius: var(--radius-sm);
+      background: var(--surface-alt);
+    }
+
+    .callout p:last-child {
+      margin-bottom: 0;
+    }
+
+    .callout.warning {
+      border-color: rgba(217, 119, 6, 0.28);
+      border-left-color: var(--warning);
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin: 16px 0;
+    }
+
+    .mini-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      background: var(--surface);
+    }
+
+    .mini-card h4 {
+      margin-top: 0;
+    }
+
+    .mini-card p:last-child,
+    .mini-card ul:last-child {
+      margin-bottom: 0;
+    }
+
+    .divider {
+      height: 1px;
+      margin: 30px 0;
+      background: var(--border);
+      border: 0;
+    }
+
+    footer.card {
+      margin-bottom: 0;
+      background: var(--surface);
+    }
+
+    .contact-box {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-top: 16px;
+      padding: 16px 18px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      background: var(--surface-alt);
+    }
+
+    .contact-box span {
+      color: var(--text-secondary);
+      font-size: 0.88rem;
+    }
+
+    .contact-box a {
+      font-weight: 700;
+    }
+
+    .fine-print {
+      margin-top: 18px;
+      color: var(--text-secondary);
+      font-size: 0.82rem;
+      line-height: 1.55;
+    }
+
+    .toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .toc a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 38px;
+      padding: 7px 13px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .toc a:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    section[id] {
+      scroll-margin-top: 20px;
+    }
+
+    @media (max-width: 720px) {
+      .page {
+        width: min(100% - 20px, var(--max-width));
+        padding: 20px 0 32px;
+      }
+
+      .card {
+        border-radius: var(--radius-md);
+        margin-bottom: 14px;
+      }
+
+      .summary,
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-box {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      ul,
+      ol {
+        padding-left: 19px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+        color: #000000;
+        font-size: 11pt;
+      }
+
+      .page {
+        width: 100%;
+        padding: 0;
+      }
+
+      .card {
+        box-shadow: none;
+        border: 1px solid #CCCCCC;
+        break-inside: avoid;
+        margin-bottom: 12pt;
+        padding: 16pt;
+      }
+
+      .toc,
+      .badge {
+        display: none;
+      }
+
+      a {
+        color: #000000;
+        text-decoration: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="card hero">
+      <div class="badge">Offline by design</div>
+      <h1>Damany <span>ضماني</span></h1>
+      <p class="lede">Privacy Policy and Terms &amp; Conditions for the Damany warranty and invoice organizer for Arabic-speaking users.</p>
+      <div class="meta">
+        <span>Effective: December 13, 2026</span>
+        <span>Last updated: December 13, 2026</span>
+        <span>Version 1.0.0</span>
+      </div>
+      <nav class="toc" aria-label="Document contents">
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#data-collection">Data Collection</a>
+        <a href="#terms">Terms &amp; Conditions</a>
+        <a href="#contact">Contact Us</a>
+      </nav>
+    </header>
+
+    <section class="card summary" aria-label="Privacy summary">
+      <div class="summary-item">
+        <strong>No account required</strong>
+        <span>The app has no sign-up, login, profile, or user account.</span>
+      </div>
+      <div class="summary-item">
+        <strong>No internet connection</strong>
+        <span>The app does not request the Android INTERNET permission.</span>
+      </div>
+      <div class="summary-item">
+        <strong>No ads or tracking</strong>
+        <span>No advertising SDKs, analytics, crash reporting, cookies, or tracking.</span>
+      </div>
+    </section>
+
+    <section class="card" id="privacy">
+      <h2>Privacy Policy</h2>
+      <p class="section-note">This Privacy Policy explains how Damany (ضماني), referred to in this document as “Damany” or “the app”, handles information. “We”, “us”, and “our” refer to the developer of Damany.</p>
+
+      <p>Damany is a personal organizer for product warranty details, purchase information, invoices, and expiry reminders. It is designed for Arabic-speaking individuals and families who want to keep their warranty records in one place. The app works fully offline and stores the information you enter on your own device.</p>
+
+      <p><strong>In short:</strong> we do not collect your personal data, we do not operate a server that receives your data, and the app does not send your data to us or to any third party. Your records stay in the app’s private storage on your device unless you choose to export or share a backup.</p>
+
+      <h3 id="data-collection">1. Data Collection</h3>
+      <p><strong>We collect no personal data.</strong> Damany has no account system, no cloud database, and no developer-operated backend. We do not receive, view, sell, rent, or trade the information you enter.</p>
+
+      <p>The app stores the following information locally on your device, because it is needed to provide the app’s features:</p>
+      <ul>
+        <li><strong>Product records:</strong> product name, category, brand, model, serial number, purchase date, purchase price and currency, seller name, and invoice number.</li>
+        <li><strong>Warranty records:</strong> warranty type (duration, exact end date, or no warranty), warranty duration or expiry date, service center name, customer service number, warranty notes, and additional notes.</li>
+        <li><strong>Attachments:</strong> a product photo and invoice or document files you choose to add. The current app supports up to five files per product, with a maximum of 20 MB per file, in JPG, PNG, WEBP, or PDF format.</li>
+        <li><strong>Settings:</strong> theme preference, reminder preferences, warning period, reminder time, and other app settings.</li>
+        <li><strong>Reminder schedules:</strong> local notification dates and times calculated from your warranty records.</li>
+      </ul>
+
+      <p>This information is stored in a local SQLite database, in the app’s private storage directory, and in local app preferences on your device. It is not uploaded to a cloud service and is not synchronized between devices.</p>
+
+      <h4>Information we do not collect</h4>
+      <p>Damany does not collect or request:</p>
+      <ul>
+        <li>your name, email address, phone number, or postal address;</li>
+        <li>account credentials, passwords, or profile information;</li>
+        <li>precise or approximate location data;</li>
+        <li>contacts, call logs, SMS, or messaging content;</li>
+        <li>microphone, camera, or health data;</li>
+        <li>bank account details or payment card details (the app does not process payments);</li>
+        <li>advertising identifiers, device fingerprints, or cross-app tracking data;</li>
+        <li>usage analytics, crash reports, or behavioural profiles.</li>
+      </ul>
+
+      <h4>Permissions</h4>
+      <p>The app requests only the following Android permissions:</p>
+      <ul>
+        <li><strong>Notifications:</strong> used to show optional local reminders before a warranty expires. You can deny or disable this permission and still use the rest of the app.</li>
+        <li><strong>Receive boot completed:</strong> used to reschedule your local reminders after the device restarts.</li>
+      </ul>
+      <p>The app does not request location, contacts, SMS, camera, microphone, or broad storage permissions. When you add a photo or document, the selection is handled by the operating system’s own file or image picker. The chosen file is copied into the app’s private storage; the app does not keep permanent access to your gallery or original files.</p>
+
+      <h4>Data retention and deletion</h4>
+      <p>Your records remain on your device until you delete them. You can delete an individual product, delete all app data from the app’s settings, or uninstall the app. Deleting a product removes its stored record and associated app-managed files. Uninstalling Damany removes its local database, preferences, and app-private attachments from the device. Because we never receive your data, we cannot access, restore, or delete it remotely.</p>
+
+      <h3 id="use-of-data">2. Use of Data</h3>
+      <p>We do not use your data because we do not receive it. On your device, the app uses the information you enter only to provide its features:</p>
+      <ul>
+        <li>display, search, sort, and filter your product and warranty records;</li>
+        <li>calculate warranty status, including active, expiring soon, expired, and no warranty;</li>
+        <li>show dashboard totals and the warranty timeline;</li>
+        <li>open the product photo and invoice or document attachments you added;</li>
+        <li>schedule local reminders before warranty expiry, if you enable them;</li>
+        <li>remember your theme, reminder, and display preferences;</li>
+        <li>create a backup archive when you explicitly request one.</li>
+      </ul>
+      <p>All of this processing happens locally on your device. We do not use your information for advertising, profiling, marketing, credit assessment, or any automated decision that affects your rights.</p>
+
+      <h3 id="data-sharing">3. Data Sharing</h3>
+      <p>We do not share, sell, rent, or disclose your data to any person, company, advertiser, data broker, or government body. The app has no server, no cloud sync, and no analytics provider that receives your records.</p>
+      <p>Your data can leave the device only when you choose to take an action such as:</p>
+      <ul>
+        <li><strong>Creating and sharing a backup:</strong> the app creates a ZIP archive containing your product data, preferences, and attachments. You then choose where to send or save it through the Android share sheet or the system file picker.</li>
+        <li><strong>Opening or sharing an attachment:</strong> if you choose to open a file with another app or share it, that app receives a copy under its own privacy policy.</li>
+      </ul>
+      <div class="callout warning">
+        <p><strong>Backup files are not encrypted.</strong> A Damany backup is a standard ZIP archive. Anyone who obtains the file may be able to read the product records and attachments inside it. Store backups in a safe place and share them only with people you trust.</p>
+      </div>
+      <p>We do not enable automatic cloud backup for app data. Android Auto Backup and device-transfer backup for Damany’s local data are disabled in the app configuration.</p>
+
+      <h3 id="ads-third-party">4. Ads &amp; Third-Party Services</h3>
+      <p>Damany contains <strong>no advertising</strong>. It does not include ad networks, advertising identifiers, mediation SDKs, analytics SDKs, crash-reporting SDKs, attribution services, social media plugins, or tracking pixels. The app does not use cookies or similar tracking technologies.</p>
+      <p>The app uses open-source Flutter and Android libraries for local functionality such as local database storage, local preferences, local notifications, file selection, PDF and image viewing, ZIP creation, and sharing. These libraries operate on your device as part of the app. We do not configure them to transmit your records to us or to a third party.</p>
+      <p>Google Play, as the app store used to distribute Damany, may process download, installation, and store-account information under Google’s own privacy policy. That processing is separate from Damany and does not give us access to the product records you store in the app.</p>
+      <p>This policy page itself is a static HTML page. It does not include cookies, analytics scripts, embedded videos, fonts loaded from third-party servers, or tracking code. If you access the page through a hosting provider, that provider may process standard web request information under its own policies; that processing is separate from the app’s handling of your records.</p>
+
+      <h3 id="data-security">5. Data Security</h3>
+      <p>Damany relies on the Android app sandbox and the security of your device. Your database, preferences, and app-managed attachments are stored in the app’s private storage area, which is designed to prevent other apps from accessing them under normal operating conditions.</p>
+      <ul>
+        <li>Keep your device protected with a screen lock, a strong passcode, and device encryption.</li>
+        <li>Keep your operating system and the app updated with the latest security fixes.</li>
+        <li>Do not install the app on a rooted, jailbroken, or otherwise compromised device if you store sensitive invoices or serial numbers.</li>
+        <li>Treat backup ZIP files as sensitive documents. They are not encrypted by the app.</li>
+        <li>Remember that a person with physical access to an unlocked device may be able to view the app’s contents.</li>
+      </ul>
+      <p>Because the app does not transmit your records to a server, there is no developer-held server database that could be breached. However, no method of local storage or electronic transmission is completely secure. We cannot guarantee absolute security, and you use the app at your own discretion.</p>
+
+      <h3 id="children">6. Children’s Privacy</h3>
+      <p>Damany is a personal record-keeping tool and is not directed to children under the age of 13, or the minimum age required by the laws of your country. The app does not knowingly collect personal information from children, and it does not collect personal information from any user.</p>
+      <p>If a parent or guardian believes that a child has entered personal information into the app, the parent or guardian can delete that information by removing the relevant product, clearing the app’s data, or uninstalling the app. Because we do not receive app data, we cannot delete it remotely. You may contact us with any questions.</p>
+
+      <h3 id="changes-policy">7. Changes to This Policy</h3>
+      <p>We may update this Privacy Policy when the app’s features, legal requirements, or data practices change. The updated version will be published on this page with a new “Last updated” date. If a change is material, we will make reasonable efforts to highlight it in the app, in the store listing, or in the release notes accompanying an app update.</p>
+      <p>Because Damany has no account system and no contact database, we cannot notify every user individually. You should review this page after app updates if you want to stay informed. Continuing to use the app after an updated policy takes effect means you accept the updated policy to the extent permitted by applicable law.</p>
+    </section>
+
+    <section class="card" id="terms">
+      <h2>Terms &amp; Conditions</h2>
+      <p class="section-note">These Terms &amp; Conditions govern your use of Damany. By installing, accessing, or using the app, you agree to these Terms. If you do not agree, do not use the app.</p>
+
+      <h3 id="app-usage">8. App Usage</h3>
+      <p>Damany is provided as a personal, non-commercial tool for organizing product warranty details, purchase information, invoices, attachments, and expiry reminders. You may use the app only for lawful purposes and in accordance with these Terms.</p>
+      <ul>
+        <li>You may install and use the app on devices you own or control.</li>
+        <li>You may store your own product records, photographs, invoices, and documents in the app.</li>
+        <li>You may create backups and restore them using the app’s built-in backup and restore features.</li>
+        <li>You may not copy, modify, distribute, sell, lease, sublicense, reverse engineer, decompile, or attempt to extract the source code of the app, except where such activity is expressly permitted by applicable law.</li>
+        <li>You may not remove or alter any ownership notices, trademarks, or legal notices in the app.</li>
+        <li>You may not use the app to store or share illegal content, to infringe the rights of others, or to interfere with the app’s normal operation.</li>
+        <li>You may not use the app in a way that could damage, disable, overburden, or impair the devices or systems of others.</li>
+      </ul>
+      <p>Damany is an organizational and reminder tool. It is not a warranty provider, repair service, insurer, legal adviser, financial adviser, or official record keeper. The app does not create, extend, transfer, or guarantee any warranty. The actual warranty terms are set by the seller, manufacturer, or service provider named in your documents, and those terms control.</p>
+      <div class="callout">
+        <p><strong>Reminders are a convenience, not a guarantee.</strong> Local notifications may be delayed, blocked, or not delivered because of device settings, battery optimization, operating-system restrictions, notification permissions, or other factors outside the app’s control. Do not rely on the app as your only reminder. Always keep the original invoice and warranty documents and verify deadlines directly with the seller or manufacturer.</p>
+      </div>
+
+      <h3 id="user-responsibility">9. User Responsibility</h3>
+      <p>You are responsible for the information you enter into Damany and for how you use it. In particular, you agree to:</p>
+      <ul>
+        <li>enter accurate product, purchase, warranty, and contact information;</li>
+        <li>make sure you have the right to store any photo, invoice, document, or personal information you add to the app;</li>
+        <li>keep the original invoices, warranty cards, receipts, and other documents issued by the seller or manufacturer;</li>
+        <li>verify warranty coverage, deadlines, and claim procedures directly with the seller, manufacturer, or service center;</li>
+        <li>create and securely store your own backups if you want to protect your records against device loss, damage, reset, or app removal;</li>
+        <li>protect your device with a screen lock and keep it physically secure;</li>
+        <li>review backup files before sharing them, because backups are unencrypted and may contain sensitive purchase and invoice information;</li>
+        <li>comply with all applicable laws when using the app and when sharing records.</li>
+      </ul>
+      <p>You are solely responsible for any backup file you create, save, send, or share, and for the actions of any third-party app or person who receives it.</p>
+
+      <h3 id="limitation-of-liability">10. Limitation of Liability</h3>
+      <p>To the maximum extent permitted by applicable law, Damany is provided “as is” and “as available”, without warranties of any kind, whether express, implied, statutory, or otherwise, including implied warranties of merchantability, fitness for a particular purpose, title, accuracy, and non-infringement. We do not warrant that the app will be uninterrupted, error-free, secure, or free of harmful components, or that any reminder will be delivered on time or at all.</p>
+      <p>To the maximum extent permitted by applicable law, the developer of Damany will not be liable for any indirect, incidental, special, consequential, exemplary, or punitive damages, or for any loss of profits, revenue, data, records, invoices, documents, goodwill, or business opportunity, arising out of or relating to:</p>
+      <ul>
+        <li>your use of, or inability to use, the app;</li>
+        <li>a missed, delayed, or undelivered reminder or notification;</li>
+        <li>an expired, voided, or rejected warranty claim;</li>
+        <li>loss, corruption, or unauthorized access to data or backup files;</li>
+        <li>device failure, loss, theft, reset, or operating-system changes;</li>
+        <li>the acts or omissions of a seller, manufacturer, service center, or third-party app;</li>
+        <li>any content or information you enter, store, export, or share.</li>
+      </ul>
+      <p>Where liability cannot be excluded, the developer’s total aggregate liability for all claims relating to the app will not exceed the greater of the amount you paid for the app or the minimum amount required by applicable law. Because the app is currently provided free of charge, that amount may be zero.</p>
+      <p>Some countries and regions do not allow the exclusion or limitation of certain warranties or liabilities. In those places, the exclusions and limitations above apply only to the maximum extent permitted by law, and nothing in these Terms limits any mandatory consumer rights or other rights that cannot legally be waived.</p>
+
+      <h3 id="app-ownership">11. App Ownership</h3>
+      <p>Damany, including its name, logo, visual identity, user interface, design, source code, documentation, and other original content, is owned by the app’s developer and is protected by applicable intellectual-property laws. These Terms grant you a limited, personal, non-exclusive, non-transferable, revocable license to use the app for its intended purpose; they do not transfer ownership of the app or any intellectual-property rights to you.</p>
+      <p>You retain ownership of the product records, photos, invoices, documents, and other content you create or add to the app. You are responsible for ensuring that you have the necessary rights to store that content. Open-source libraries used by the app remain the property of their respective authors and are used under their applicable licenses.</p>
+      <p>You may not use the Damany name, logo, or branding in a way that suggests endorsement, partnership, or affiliation without prior written permission.</p>
+
+      <h3 id="changes-terms">12. Changes to These Terms</h3>
+      <p>We may update these Terms from time to time to reflect changes in the app, legal requirements, or our practices. The updated Terms will be published on this page with a new “Last updated” date. Where required by law, we will provide additional notice. Your continued use of the app after updated Terms take effect means you accept the updated Terms to the extent permitted by applicable law.</p>
+
+      <h3 id="termination">13. Termination and Availability</h3>
+      <p>You may stop using Damany at any time by uninstalling the app and deleting any backup files you created. We may update, modify, suspend, or discontinue the app or any of its features at any time. Because the app operates locally, uninstalling it removes its local data from your device, subject to the behavior of your operating system and any backups you created.</p>
+
+      <h3 id="contact">14. Contact Us</h3>
+      <p>If you have questions about this Privacy Policy, these Terms &amp; Conditions, the app’s data practices, or a request relating to your data, contact us at the email address below. Please include the app name, Damany (ضماني), in your message so we can identify your request.</p>
+      <div class="contact-box">
+        <span>Email</span>
+        <a href="mailto:mohamedhashimrezk73@gmail.com">mohamedhashimrezk73@gmail.com</a>
+      </div>
+      <p class="fine-print">Because Damany stores your records only on your device, we cannot view, recover, or delete them remotely. To delete your data, use the app’s delete or clear-data options, or uninstall the app. If you also created backup files, delete those files from the location where you saved or shared them.</p>
+    </section>
+
+    <footer class="card">
+      <p><strong>Damany (ضماني)</strong> — Offline warranty and invoice organizer.</p>
+      <p class="fine-print">Android package: com.damany.dev3solutions. This document is effective as of December 13, 2026. It applies to the Damany Android app and to this policy page. If you do not agree with these Privacy Policy and Terms &amp; Conditions, please do not use the app.</p>
+    </footer>
+  </main>
+</body>
+</html>
