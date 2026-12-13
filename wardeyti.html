@@ -1,0 +1,977 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Privacy Policy and Terms &amp; Conditions for Wardeyti (ورديتي), an offline Arabic shift-scheduling app.">
+  <title>Wardeyti (ورديتي) — Privacy Policy &amp; Terms</title>
+  <style>
+    :root {
+      --page-bg: #eef1f7;
+      --surface: #ffffff;
+      --surface-soft: #f6f8fc;
+      --text: #1c2230;
+      --muted: #5e687a;
+      --primary: #3949ab;
+      --primary-strong: #283593;
+      --primary-soft: #e8eaf6;
+      --border: #dfe4ee;
+      --success: #1f6b4f;
+      --success-soft: #e8f5ef;
+      --warning: #7a4d00;
+      --warning-soft: #fff6df;
+      --danger: #9d2c2c;
+      --shadow: 0 12px 36px rgba(31, 45, 80, 0.08);
+      --radius: 20px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --page-bg: #10131a;
+        --surface: #191e28;
+        --surface-soft: #212836;
+        --text: #eef1f7;
+        --muted: #b2bbca;
+        --primary: #9fa8ff;
+        --primary-strong: #c5cbff;
+        --primary-soft: #262d4a;
+        --border: #303949;
+        --success: #7bd8b3;
+        --success-soft: #17382e;
+        --warning: #ffd079;
+        --warning-soft: #3b2d12;
+        --danger: #ff9d9d;
+        --shadow: 0 12px 36px rgba(0, 0, 0, 0.28);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background:
+        radial-gradient(circle at 8% 0%, rgba(57, 73, 171, 0.12), transparent 34rem),
+        var(--page-bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration-thickness: 0.08em;
+      text-underline-offset: 0.18em;
+    }
+
+    a:hover {
+      color: var(--primary-strong);
+    }
+
+    .page {
+      width: min(100% - 32px, 900px);
+      margin: 0 auto;
+      padding: 32px 0 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: clamp(20px, 4vw, 36px);
+    }
+
+    .card + .card,
+    .card + nav,
+    nav + .card {
+      margin-top: 16px;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      right: -90px;
+      top: -110px;
+      background: var(--primary-soft);
+      opacity: 0.8;
+      pointer-events: none;
+    }
+
+    .brand-row {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .app-mark {
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+      width: 58px;
+      height: 58px;
+      border-radius: 18px;
+      background: var(--primary);
+      color: var(--surface);
+      font-size: 30px;
+      font-weight: 800;
+      line-height: 1;
+      box-shadow: 0 8px 18px rgba(57, 73, 171, 0.25);
+    }
+
+    .eyebrow {
+      margin: 0 0 2px;
+      color: var(--primary);
+      font-size: 0.78rem;
+      font-weight: 750;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.6rem, 5vw, 2.35rem);
+      line-height: 1.18;
+      letter-spacing: -0.025em;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: clamp(1.16rem, 3.4vw, 1.38rem);
+      line-height: 1.3;
+      letter-spacing: -0.012em;
+    }
+
+    h3 {
+      margin: 26px 0 8px;
+      font-size: 1rem;
+      line-height: 1.4;
+    }
+
+    h2 .section-number {
+      display: inline-grid;
+      place-items: center;
+      width: 28px;
+      height: 28px;
+      margin-right: 10px;
+      border-radius: 9px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 0.82rem;
+      font-weight: 800;
+      vertical-align: 0.08em;
+    }
+
+    .lede {
+      position: relative;
+      z-index: 1;
+      max-width: 690px;
+      margin: 20px 0 0;
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+
+    .meta {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      margin-top: 20px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    .meta strong {
+      color: var(--text);
+      font-weight: 650;
+    }
+
+    .glance-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .glance-item {
+      padding: 16px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--surface-soft);
+    }
+
+    .glance-item strong {
+      display: block;
+      margin-bottom: 3px;
+      font-size: 0.94rem;
+    }
+
+    .glance-item span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.83rem;
+      line-height: 1.5;
+    }
+
+    .toc {
+      padding: clamp(18px, 3vw, 24px);
+    }
+
+    .toc h2 {
+      margin-bottom: 10px;
+      font-size: 1rem;
+    }
+
+    .toc-links {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px 18px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .toc-links a {
+      display: block;
+      padding: 5px 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+      text-decoration: none;
+    }
+
+    .toc-links a:hover,
+    .toc-links a:focus-visible {
+      color: var(--primary);
+      text-decoration: underline;
+    }
+
+    section[id] {
+      scroll-margin-top: 18px;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    p:last-child,
+    ul:last-child,
+    ol:last-child {
+      margin-bottom: 0;
+    }
+
+    ul,
+    ol {
+      margin: 0 0 12px;
+      padding-left: 1.25rem;
+    }
+
+    li {
+      margin: 5px 0;
+    }
+
+    li::marker {
+      color: var(--primary);
+    }
+
+    .data-table {
+      width: 100%;
+      margin: 16px 0;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+
+    .data-table th,
+    .data-table td {
+      padding: 11px 12px;
+      border: 1px solid var(--border);
+      text-align: left;
+      vertical-align: top;
+    }
+
+    .data-table th {
+      background: var(--surface-soft);
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .data-table td:last-child {
+      white-space: nowrap;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      line-height: 1.5;
+    }
+
+    .pill-local {
+      background: var(--success-soft);
+      color: var(--success);
+    }
+
+    .callout {
+      margin: 16px 0;
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      border-radius: 12px;
+      background: var(--surface-soft);
+      font-size: 0.93rem;
+    }
+
+    .callout.warning {
+      border-left-color: var(--warning);
+      background: var(--warning-soft);
+    }
+
+    .callout strong {
+      color: var(--text);
+    }
+
+    .section-kicker {
+      margin: -4px 0 14px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    .contact-box {
+      margin-top: 16px;
+      padding: 18px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--surface-soft);
+    }
+
+    .contact-box p {
+      margin: 0;
+    }
+
+    .contact-email {
+      display: inline-block;
+      margin-top: 6px;
+      font-size: 1.04rem;
+      font-weight: 750;
+      overflow-wrap: anywhere;
+    }
+
+    .footer {
+      width: min(100% - 32px, 900px);
+      margin: 0 auto;
+      padding: 10px 8px 36px;
+      color: var(--muted);
+      font-size: 0.8rem;
+      text-align: center;
+    }
+
+    @media (max-width: 680px) {
+      body {
+        font-size: 15.5px;
+      }
+
+      .page {
+        width: min(100% - 24px, 900px);
+        padding-top: 18px;
+      }
+
+      .card + .card,
+      .card + nav,
+      nav + .card {
+        margin-top: 12px;
+      }
+
+      .glance-grid,
+      .toc-links {
+        grid-template-columns: 1fr;
+      }
+
+      .data-table,
+      .data-table thead,
+      .data-table tbody,
+      .data-table tr,
+      .data-table th,
+      .data-table td {
+        display: block;
+      }
+
+      .data-table thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+      }
+
+      .data-table tr {
+        margin-bottom: 10px;
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        overflow: hidden;
+      }
+
+      .data-table tr:last-child {
+        margin-bottom: 0;
+      }
+
+      .data-table td {
+        border: 0;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .data-table td:last-child {
+        border-bottom: 0;
+        white-space: normal;
+      }
+
+      .data-table td::before {
+        content: attr(data-label) ": ";
+        color: var(--muted);
+        font-weight: 700;
+      }
+
+      .data-table td:last-child::before {
+        content: "Transmitted: ";
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    @media print {
+      body {
+        background: #fff;
+        color: #000;
+        font-size: 11pt;
+      }
+
+      .page,
+      .footer {
+        width: 100%;
+        padding: 0;
+      }
+
+      .card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+
+      .toc {
+        display: none;
+      }
+
+      a {
+        color: inherit;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="card hero">
+      <div class="brand-row">
+        <div class="app-mark" aria-hidden="true">و</div>
+        <div>
+          <p class="eyebrow">Wardeyti · ورديتي</p>
+          <h1>Privacy Policy &amp; Terms</h1>
+        </div>
+      </div>
+      <p class="lede">
+        Wardeyti is an Arabic-first, offline shift-scheduling app for organizing work shifts,
+        rotating schedules, days off, leave days, monthly planned hours, and optional local
+        shift reminders. This page explains what the app does with your information and the
+        terms that apply when you use it.
+      </p>
+      <div class="meta">
+        <span><strong>App:</strong> Wardeyti (ورديتي)</span>
+        <span><strong>Version:</strong> 1.0</span>
+        <span><strong>Effective:</strong> December 13, 2026</span>
+      </div>
+    </header>
+
+    <section class="card" aria-labelledby="glance-title">
+      <h2 id="glance-title">At a Glance</h2>
+      <p class="section-kicker">The short version, before the details.</p>
+      <div class="glance-grid">
+        <div class="glance-item">
+          <strong>Offline by design</strong>
+          <span>Your schedules and notes stay on your device. The release app does not send them to a server.</span>
+        </div>
+        <div class="glance-item">
+          <strong>No account needed</strong>
+          <span>No sign-up, login, cloud sync, or personal profile is required or offered.</span>
+        </div>
+        <div class="glance-item">
+          <strong>No ads or tracking</strong>
+          <span>No advertising, analytics, cookies, location tracking, or data selling.</span>
+        </div>
+      </div>
+    </section>
+
+    <nav class="card toc" aria-label="Table of contents">
+      <h2>Contents</h2>
+      <ol class="toc-links">
+        <li><a href="#data-collection">1. Data Collection</a></li>
+        <li><a href="#use-of-data">2. Use of Data</a></li>
+        <li><a href="#data-sharing">3. Data Sharing</a></li>
+        <li><a href="#ads-third-parties">4. Ads &amp; Third-Party Services</a></li>
+        <li><a href="#data-security">5. Data Security</a></li>
+        <li><a href="#childrens-privacy">6. Children’s Privacy</a></li>
+        <li><a href="#your-choices">7. Your Choices &amp; Rights</a></li>
+        <li><a href="#retention">8. Retention &amp; Deletion</a></li>
+        <li><a href="#changes-to-policy">9. Changes to This Policy</a></li>
+        <li><a href="#terms">10. Terms &amp; Conditions</a></li>
+        <li><a href="#app-usage">11. App Usage</a></li>
+        <li><a href="#user-responsibility">12. User Responsibility</a></li>
+        <li><a href="#limitation-of-liability">13. Limitation of Liability</a></li>
+        <li><a href="#app-ownership">14. App Ownership</a></li>
+        <li><a href="#changes-to-terms">15. Changes to These Terms</a></li>
+        <li><a href="#contact">16. Contact Us</a></li>
+      </ol>
+    </nav>
+
+    <section class="card" id="data-collection">
+      <h2><span class="section-number">1</span>Data Collection</h2>
+      <p>
+        Wardeyti is designed to work without an account and without a connection to a
+        developer-operated server. The app does not collect, transmit, or upload your personal
+        information, schedule, notes, device location, contacts, photos, microphone audio, or
+        advertising identifiers.
+      </p>
+      <p>
+        The information below is created by you and stored only in the app’s private storage on
+        your device:
+      </p>
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th scope="col">Information</th>
+            <th scope="col">Stored locally</th>
+            <th scope="col">Transmitted</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="Information">Shift types: names, start and end times, unpaid breaks, and colors</td>
+            <td data-label="Stored locally">Yes</td>
+            <td><span class="pill pill-local">No</span></td>
+          </tr>
+          <tr>
+            <td data-label="Information">Rotation pattern: start date and the shift or rest day for each cycle day</td>
+            <td data-label="Stored locally">Yes</td>
+            <td><span class="pill pill-local">No</span></td>
+          </tr>
+          <tr>
+            <td data-label="Information">Calendar edits: dates, shift changes, rest days, leave days, break overrides, and optional notes</td>
+            <td data-label="Stored locally">Yes</td>
+            <td><span class="pill pill-local">No</span></td>
+          </tr>
+          <tr>
+            <td data-label="Information">Preferences: reminder timing and light, dark, or system theme</td>
+            <td data-label="Stored locally">Yes</td>
+            <td><span class="pill pill-local">No</span></td>
+          </tr>
+          <tr>
+            <td data-label="Information">Reminder details scheduled with your device’s notification system</td>
+            <td data-label="Stored locally">Yes</td>
+            <td><span class="pill pill-local">No</span></td>
+          </tr>
+          <tr>
+            <td data-label="Information">Backup file, only when you choose to export one</td>
+            <td data-label="Stored locally">Yes, until you share, move, or delete it</td>
+            <td><span class="pill pill-local">Only by you</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <h3>What the app does not collect</h3>
+      <ul>
+        <li>Your name, email address, phone number, postal address, or account credentials.</li>
+        <li>Precise or approximate location, GPS data, or location history.</li>
+        <li>Contacts, calendar entries from other apps, photos, files, camera, or microphone content.</li>
+        <li>Advertising identifiers, device fingerprints, analytics events, or crash reports sent to the developer.</li>
+        <li>Browsing history, usage statistics, or behavioural profiles.</li>
+        <li>Payment information. Wardeyti does not process payments inside the app.</li>
+      </ul>
+      <div class="callout">
+        <strong>Internet access:</strong> The normal release build of Wardeyti does not request
+        the Android Internet permission and does not send your app data over the internet.
+        Development builds may request Internet access only so Flutter development tools can
+        connect; that is not part of normal app use.
+      </div>
+      <p>
+        If you contact the developer by email, the developer will receive your email address and
+        whatever you include in your message. That information is used only to respond to you and
+        is not combined with your in-app schedule data.
+      </p>
+    </section>
+
+    <section class="card" id="use-of-data">
+      <h2><span class="section-number">2</span>Use of Data</h2>
+      <p>
+        All schedule-related processing happens on your device. The app uses the information you
+        enter only to provide its features:
+      </p>
+      <ul>
+        <li>Display your shift types, rotation pattern, calendar, and per-day overrides.</li>
+        <li>Calculate planned shift duration and monthly planned hours, excluding unpaid breaks.</li>
+        <li>Show monthly counts of shifts, rest days, and leave days.</li>
+        <li>Remember your selected reminder timing and theme preference.</li>
+        <li>Schedule optional local notifications before upcoming shifts.</li>
+        <li>Create a backup file when you choose to export and restore one when you choose to import.</li>
+        <li>Respond to a support or privacy question you send by email.</li>
+      </ul>
+      <p>
+        The app does not use your information for advertising, profiling, automated
+        decision-making, credit checks, employment monitoring, or any purpose unrelated to the
+        features described above. The developer does not receive your in-app data and therefore
+        does not use it for any purpose.
+      </p>
+      <div class="callout">
+        <strong>Planning tool only:</strong> Monthly totals are calculated from the schedule you
+        enter. They are not an official attendance record, payroll statement, wage calculation, or
+        employer confirmation.
+      </div>
+    </section>
+
+    <section class="card" id="data-sharing">
+      <h2><span class="section-number">3</span>Data Sharing</h2>
+      <p>
+        The developer does not sell, rent, trade, publish, or share your in-app information. The
+        app has no cloud database, no developer-operated backend, and no account system, so your
+        schedule data is not sent to the developer or to other companies.
+      </p>
+      <p>Information can leave your device only in the following user-controlled situations:</p>
+      <ul>
+        <li>
+          <strong>Backup export:</strong> When you export a backup, the app creates a JSON file and
+          opens your device’s share sheet. You decide whether to save, send, or share that file.
+          Any app, person, or service you choose may then receive its contents.
+        </li>
+        <li>
+          <strong>Backup import:</strong> When you import a backup, the app uses your device’s file
+          picker to read the file you select. The selected file is processed locally.
+        </li>
+        <li>
+          <strong>System services:</strong> Your device’s operating system handles notifications,
+          the share sheet, and the file picker. Those system services may process limited
+          technical information under the device manufacturer’s or platform provider’s own terms.
+        </li>
+        <li>
+          <strong>Email contact:</strong> If you email the developer, your email provider and the
+          developer’s email provider process the message in order to deliver it.
+        </li>
+        <li>
+          <strong>Legal requirements:</strong> The developer may disclose email correspondence if
+          required by applicable law. The developer cannot disclose in-app schedule data because it
+          is not received or stored by the developer.
+        </li>
+      </ul>
+      <p>
+        Once you share an exported backup with another app or person, the developer cannot control,
+        retrieve, or delete that copy. Review the privacy practices of any recipient before sharing
+        a backup.
+      </p>
+    </section>
+
+    <section class="card" id="ads-third-parties">
+      <h2><span class="section-number">4</span>Ads &amp; Third-Party Services</h2>
+      <p>
+        Wardeyti contains no advertisements and does not integrate advertising networks,
+        analytics platforms, crash-reporting services, tracking pixels, social login, or
+        third-party cloud storage. The app does not use cookies or similar tracking technologies,
+        and this policy page does not set cookies.
+      </p>
+      <p>
+        The app uses open-source software libraries that run locally on your device for functions
+        such as the local database, preferences, file selection, sharing, and notifications. These
+        libraries do not send your app data to the developer. Your device’s operating system and
+        any app you intentionally share a backup with operate under their own privacy policies.
+      </p>
+      <div class="callout">
+        <strong>No sale of data:</strong> The developer does not sell or share personal information
+        for cross-context behavioural advertising, and there is no advertising identifier for the
+        app to sell or share.
+      </div>
+    </section>
+
+    <section class="card" id="data-security">
+      <h2><span class="section-number">5</span>Data Security</h2>
+      <p>
+        Wardeyti stores its database and preferences in the app’s private storage area, which the
+        mobile operating system isolates from other apps. The current Android build also disables
+        operating-system cloud backup and device-transfer handling for the app’s data, so the app
+        does not automatically copy your schedule to a platform cloud backup.
+      </p>
+      <p>
+        The app does not encrypt its local database or settings separately, and exported backup
+        files are not encrypted. Their protection depends on your device lock, device encryption,
+        operating-system security, and where you choose to store or send the backup.
+      </p>
+      <div class="callout warning">
+        <strong>Important:</strong> Backup files may contain shift names, dates, leave days, and
+        personal notes. Treat them as private. Do not share them with people or apps you do not
+        trust. If you lose the file or share it publicly, the developer cannot recover it or
+        remove copies held by others.
+      </div>
+      <p>
+        Reminder notifications may show a shift name and time on your lock screen or notification
+        shade, depending on your device settings. You can disable reminders in the app or manage
+        notification visibility in your device settings.
+      </p>
+      <p>
+        No method of local storage is completely secure. If someone has access to your unlocked
+        device, can bypass its security, or has rooted or compromised it, they may be able to access
+        app data. Keep your device protected with a screen lock and current system updates.
+      </p>
+    </section>
+
+    <section class="card" id="childrens-privacy">
+      <h2><span class="section-number">6</span>Children’s Privacy</h2>
+      <p>
+        Wardeyti is a workplace scheduling tool intended for adults and working users. It is not
+        directed to children under 13, or under the higher minimum age required in your country.
+        The app does not require an account and does not knowingly collect personal information
+        from children.
+      </p>
+      <p>
+        Because schedule information remains on the device, a child’s use of the app does not send
+        data to the developer. If a parent or guardian believes that a child has sent personal
+        information to the developer by email, they may contact the developer to request deletion.
+      </p>
+    </section>
+
+    <section class="card" id="your-choices">
+      <h2><span class="section-number">7</span>Your Choices &amp; Rights</h2>
+      <p>
+        You control the information you enter. Inside the app you can edit or remove shift types,
+        change the rotation pattern, edit individual days, clear notes, turn reminders on or off,
+        export a backup, restore a backup, and delete all app data.
+      </p>
+      <ul>
+        <li><strong>Access and correction:</strong> View and edit your schedule directly in the app.</li>
+        <li><strong>Deletion:</strong> Use “Delete All Data” in Settings, or uninstall the app.</li>
+        <li><strong>Notifications:</strong> Disable reminders in the app or revoke notification permission in device settings.</li>
+        <li><strong>Email correspondence:</strong> Ask the developer to delete support emails you have sent, subject to legal retention requirements.</li>
+      </ul>
+      <p>
+        Depending on where you live, you may have rights under data-protection laws such as the
+        GDPR or CCPA/CPRA. Because the developer does not receive your in-app data, requests
+        concerning that data can be fulfilled directly on your device. You may still contact the
+        developer about any privacy question or about information you sent by email.
+      </p>
+    </section>
+
+    <section class="card" id="retention">
+      <h2><span class="section-number">8</span>Retention &amp; Deletion</h2>
+      <p>
+        Shift types, patterns, overrides, notes, and preferences remain on your device until you
+        delete them, clear the app’s storage, or uninstall the app. The app keeps no copy on a
+        developer server.
+      </p>
+      <p>
+        Exported backup files remain wherever you saved or sent them. Deleting app data does not
+        delete backup copies that you previously saved to another folder, cloud drive, email, or
+        messaging app. You must delete those copies yourself.
+      </p>
+      <p>
+        The app may keep a temporary backup file in its cache while using the share sheet. You can
+        remove it by clearing the app cache or uninstalling the app. Support emails are kept only as
+        long as reasonably needed to respond and meet legal obligations, unless you ask for earlier
+        deletion.
+      </p>
+    </section>
+
+    <section class="card" id="changes-to-policy">
+      <h2><span class="section-number">9</span>Changes to This Policy</h2>
+      <p>
+        This policy may be updated if the app’s features, legal requirements, or data practices
+        change. The revised version will show a new effective date at the top of this page. If a
+        change materially affects how information is handled, the developer will provide
+        reasonable notice in the app, in the store listing, or on this page before the change takes
+        effect.
+      </p>
+      <p>
+        Continued use of the app after an updated policy takes effect means you accept the updated
+        policy. If you do not agree, stop using the app and delete your local data.
+      </p>
+    </section>
+
+    <section class="card" id="terms">
+      <h2><span class="section-number">10</span>Terms &amp; Conditions</h2>
+      <p>
+        These Terms &amp; Conditions govern your use of Wardeyti. By downloading, installing,
+        accessing, or using the app, you agree to these Terms and to the Privacy Policy above. If
+        you do not agree, do not use the app.
+      </p>
+      <p>
+        Subject to your compliance with these Terms, the developer grants you a limited, personal,
+        non-exclusive, non-transferable, revocable licence to install and use Wardeyti on devices
+        you own or control for your personal scheduling purposes. This licence does not transfer
+        ownership of the app or any intellectual property rights in it.
+      </p>
+    </section>
+
+    <section class="card" id="app-usage">
+      <h2><span class="section-number">11</span>App Usage</h2>
+      <p>You may use Wardeyti for lawful personal scheduling, including:</p>
+      <ul>
+        <li>Creating shift types with start times, end times, unpaid breaks, and colors.</li>
+        <li>Building repeating rotation patterns of up to 31 days.</li>
+        <li>Reviewing your monthly calendar and adjusting individual days.</li>
+        <li>Recording rest days, leave days, break overrides, and personal notes.</li>
+        <li>Viewing monthly planned hours and shift counts.</li>
+        <li>Enabling optional local reminders before shifts.</li>
+        <li>Exporting and importing your own backup files.</li>
+      </ul>
+      <p>You must not:</p>
+      <ul>
+        <li>Use the app in violation of any applicable law or regulation.</li>
+        <li>Reverse engineer, decompile, disassemble, or attempt to extract the app’s source code, except where the law expressly permits it.</li>
+        <li>Copy, modify, distribute, sell, rent, sublicense, or commercially exploit the app or its content without written permission.</li>
+        <li>Remove ownership notices or interfere with the app’s security, integrity, or normal operation.</li>
+        <li>Use the app to store or distribute unlawful, harmful, or abusive content.</li>
+      </ul>
+      <p>
+        The app is a planning aid. It does not replace your employer’s roster, attendance system,
+        payroll records, or any official workplace instruction. Always confirm your actual schedule
+        with your employer.
+      </p>
+    </section>
+
+    <section class="card" id="user-responsibility">
+      <h2><span class="section-number">12</span>User Responsibility</h2>
+      <p>You are responsible for:</p>
+      <ul>
+        <li><strong>Accuracy:</strong> Entering correct shift times, breaks, rotation patterns, dates, and notes.</li>
+        <li><strong>Verification:</strong> Checking that the schedule shown by the app matches your employer’s official schedule.</li>
+        <li><strong>Backups:</strong> Creating and safely storing your own backup before changing devices, clearing data, or uninstalling the app.</li>
+        <li><strong>Backup security:</strong> Protecting exported backup files, which are unencrypted and may contain personal notes.</li>
+        <li><strong>Device security:</strong> Maintaining a screen lock, system updates, and appropriate device security.</li>
+        <li><strong>Permissions:</strong> Granting or denying notification permission and keeping reminder settings appropriate for your needs.</li>
+        <li><strong>Notification limitations:</strong> Understanding that reminders may be delayed, suppressed, or not delivered because of battery optimisation, device settings, operating-system restrictions, or other factors outside the app’s control.</li>
+        <li><strong>Lawful use:</strong> Using the app only for lawful purposes and respecting the rights of others.</li>
+      </ul>
+      <p>
+        Do not rely on Wardeyti for safety-critical, emergency, medical, or legally binding
+        scheduling. Use a separate reliable method for any schedule where a missed or delayed alert
+        could cause harm or significant loss.
+      </p>
+    </section>
+
+    <section class="card" id="limitation-of-liability">
+      <h2><span class="section-number">13</span>Limitation of Liability</h2>
+      <p>
+        Wardeyti is provided “as is” and “as available” to the maximum extent permitted by law. The
+        developer does not promise that the app will always be available, error-free, accurate,
+        uninterrupted, or compatible with every device or operating-system version.
+      </p>
+      <p>
+        To the maximum extent permitted by applicable law, the developer is not liable for indirect,
+        incidental, special, consequential, exemplary, or punitive damages, or for loss of profits,
+        wages, employment opportunities, data, backups, goodwill, or device functionality arising
+        from or related to your use of, or inability to use, the app.
+      </p>
+      <p>
+        This includes, without limitation, losses caused by incorrect schedule entries, missed or
+        delayed reminders, notification permission changes, operating-system restrictions, device
+        failure, data loss, deletion of app data, loss or disclosure of an exported backup, or
+        reliance on monthly hour totals.
+      </p>
+      <p>
+        Where liability cannot be fully excluded, the developer’s total liability arising from or
+        related to the app or these Terms will not exceed the amount you paid for the app during the
+        twelve months before the event giving rise to the claim, or the minimum amount required by
+        applicable law. If the app was provided free of charge, that amount is zero to the extent
+        permitted by law.
+      </p>
+      <p>
+        Nothing in these Terms excludes or limits liability that cannot lawfully be excluded or
+        limited, including mandatory consumer rights in your country of residence.
+      </p>
+    </section>
+
+    <section class="card" id="app-ownership">
+      <h2><span class="section-number">14</span>App Ownership</h2>
+      <p>
+        Wardeyti, including its name, design, user interface, source code, graphics, and original
+        content, is owned by the app developer and is protected by applicable intellectual property
+        laws. These Terms give you a limited right to use the app; they do not give you ownership of
+        the app or its intellectual property.
+      </p>
+      <p>
+        You retain ownership of the shift schedules, notes, and other information you create in the
+        app. The developer does not claim ownership of that local content and does not receive a
+        licence to use it, because it remains on your device.
+      </p>
+      <p>
+        “Wardeyti” and “ورديتي” are app names used by the developer. Third-party trademarks and
+        open-source components remain the property of their respective owners.
+      </p>
+    </section>
+
+    <section class="card" id="changes-to-terms">
+      <h2><span class="section-number">15</span>Changes to These Terms</h2>
+      <p>
+        The developer may update these Terms to reflect changes to the app, legal requirements, or
+        business practices. The updated Terms will be posted on this page with a new effective date.
+        Continued use of the app after the updated Terms take effect means you accept the updated
+        Terms.
+      </p>
+      <p>
+        If any provision of these Terms is found unenforceable, the remaining provisions will
+        continue in effect. A failure to enforce a provision is not a waiver of the right to enforce
+        it later. These Terms, together with the Privacy Policy, are the entire agreement between
+        you and the developer regarding the app.
+      </p>
+    </section>
+
+    <section class="card" id="contact">
+      <h2><span class="section-number">16</span>Contact Us</h2>
+      <p>
+        For questions about this Privacy Policy, these Terms, or the way Wardeyti handles
+        information, contact the developer by email:
+      </p>
+      <div class="contact-box">
+        <p><strong>Email</strong></p>
+        <a class="contact-email" href="mailto:mohamedhashimrezk73@gmail.com">mohamedhashimrezk73@gmail.com</a>
+      </div>
+      <p style="margin-top: 16px;">
+        Please include “Wardeyti” in the subject line so your message can be identified. The
+        developer will make reasonable efforts to respond within a reasonable time.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Wardeyti (ورديتي). All rights reserved.</p>
+    <p>Privacy Policy &amp; Terms &amp; Conditions · Effective December 13, 2026</p>
+  </footer>
+</body>
+</html>
